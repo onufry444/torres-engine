@@ -1,19 +1,19 @@
 # Torres
 
-Silnik szachowy napisany w C++ (bitboardy, przeszukiwanie alfa-beta, sieć neuronowa NNUE), mówiący protokołem UCI.
+A chess engine written in C++ (bitboards, alpha-beta search, NNUE neural network), speaking the UCI protocol.
 
-![Siła Torresa](elo.svg)
+![Torres strength](elo.svg)
 
-## Budowa
+## Build
 ```
 g++ -O3 -march=native -std=c++17 uci.cpp -o torres
 ```
 
-## Użycie
-Uruchom `./torres` i podłącz go do dowolnego programu szachowego obsługującego UCI albo wpisz komendy ręcznie (`uci`, `position startpos`, `go movetime 1000`).
+## Usage
+Run `./torres` and connect it to any chess GUI that supports UCI, or type the commands manually (`uci`, `position startpos`, `go movetime 1000`).
 
-## Zawartość
-- `engine.h`, `uci.cpp`: silnik.
-- `net.h`, `net.json`: aktualna sieć. Starsze wersje są w `models/`.
-- `history.json`, `elo.svg`: historia siły kolejnych wersji.
-- `wasm.cpp`: wersja do przeglądarki.
+## Contents
+- `engine.h`, `uci.cpp`: engine.
+- `net.h`, `net.json`: current network. Older versions are in `models/`.
+- `history.json`, `elo.svg`: strength history of successive versions.
+- `wasm.cpp`: browser version.

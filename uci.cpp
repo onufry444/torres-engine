@@ -14,7 +14,7 @@ static const char*START="rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 
 int main(){
   engine_init();set_position(START);std::string line;
   while(std::getline(std::cin,line)){std::istringstream in(line);std::string c,t;in>>c;
-    if(c=="uci")puts("id name Gambit 1.0\nid author Claude\noption name Hash type spin default 32 min 32 max 32\noption name Threads type spin default 1 min 1 max 1\noption name Classic type check default false\nuciok");
+    if(c=="uci")puts("id name Torres\nid author Torres authors\noption name Hash type spin default 32 min 32 max 32\noption name Threads type spin default 1 min 1 max 1\noption name Classic type check default false\nuciok");
     else if(c=="isready")puts("readyok");
     else if(c=="ucinewgame")engine_newgame();
     else if(c=="position"){in>>t;std::string fen;if(t=="startpos"){fen=START;in>>t;}else{while(in>>t&&t!="moves")fen+=t+" ";}
