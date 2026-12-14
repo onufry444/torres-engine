@@ -5,5 +5,13 @@
   "elo_step": 0,
   "date": "2026-12-07",
   "published": false
+ },
+ {
+  "version": 2,
+  "elo_total": 76,
+  "elo_step": 76,
+  "date": "2026-12-14",
+  "published": true,
+  "candidate": "v1-trial-20261214-231800-a04b"
  }
 ]
