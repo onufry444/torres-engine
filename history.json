@@ -13,5 +13,13 @@
   "date": "2026-12-14",
   "published": true,
   "candidate": "v1-trial-20261214-231800-a04b"
+ },
+ {
+  "version": 3,
+  "elo_total": 320,
+  "elo_step": 244,
+  "date": "2026-12-15",
+  "published": true,
+  "candidate": "v2-trial-20261214-235002-e5ee"
  }
 ]
